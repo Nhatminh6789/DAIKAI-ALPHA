@@ -1,4 +1,4 @@
--- Chạy 1 lần trong Supabase: SQL Editor -> New query -> dán -> Run
+
 create table if not exists public.public_profiles (
   id uuid primary key references auth.users(id) on delete cascade,
   code text not null unique,

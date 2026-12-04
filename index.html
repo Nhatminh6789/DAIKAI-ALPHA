@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>DAIKAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap"><link rel="stylesheet" href="style.css"></head><body>
+<button id="pauseB" aria-label="Tạm dừng"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.2"/><rect x="14" y="4" width="5" height="16" rx="1.2"/></svg></button>
+<div id="ct"><b>TIẾP TỤC?</b><small id="ctT"></small><button id="ctY">TIẾP TỤC</button><button id="ctN">VỀ MENU</button></div>
+<div id="pz"><b>TẠM DỪNG</b><button id="pzR">TIẾP TỤC</button><button id="pzS">CHƠI LẠI</button><button id="pzQ">VỀ MENU</button></div>
+<div id="rot"><b>Vui lòng quay màn hình để có trải nghiệm tốt hơn</b></div>
+<div id="load"><b>ĐANG TẢI</b><div id="barw"><div id="bar"></div></div><small id="pct">0%</small></div>
+<div id="tap"><div class="ver"><b>ALPHA</b><span>26.30.11</span></div><img id="tlogo" data-a="assets/images/logo.png" alt="DAIKAI"><b>Chạm bất cứ đâu để tiếp tục</b></div>
+<div id="menu"><div class="ver"><b>ALPHA</b><span>26.30.11</span></div><button id="mute" aria-label="Nhạc">♪</button><button id="gear" aria-label="Chỉnh nút"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button><div id="set"><button id="stDone" aria-label="Quay lại"><svg viewBox="0 0 14 24"><path d="M11.5 2.5L3 12l8.5 9.5"/></svg></button><h2>SETTING</h2>
+<nav id="stTabs"><button class="sel" data-p="0">Lối chơi</button><button data-p="1">Âm lượng</button><button data-p="2">Đồ hoạ</button></nav>
+<div id="stBody" class="scy">
+<section class="pg sel" id="stP0">
+<div class="row"><span>Chế độ máy tính</span><button class="ck" id="ckPc"><i></i></button></div>
+<div id="kbSec"></div>
+<div class="row rt"><span>Điều khiển</span><button class="ck" id="ckJoy"><b>Joystick</b><i></i></button><button class="ck" id="ckDp"><b>Dpad</b><i></i></button></div>
+<div class="row" id="rowEdit"><span>Tuỳ chỉnh điều khiển</span><button class="act" id="stEdit">Chỉnh</button></div>
+<div class="row rt"><span>Độ nhạy</span><div class="sl" id="slN"><i></i><u></u></div><b class="pc" id="pcN">50%</b></div>
+</section>
+<section class="pg" id="stP1">
+<div class="row"><span>Âm lượng tổng</span><div class="sl" id="slA"><i></i><u></u></div><b class="pc" id="pcA">50%</b></div>
+<div class="row"><span>Hiệu ứng</span><div class="sl" id="slX"><i></i><u></u></div><b class="pc" id="pcX">50%</b></div>
+<div class="row"><span>Tiếng súng</span><div class="sl" id="slG"><i></i><u></u></div><b class="pc" id="pcG">50%</b></div>
+<div class="row"><span>Nhạc</span><div class="sl" id="slM"><i></i><u></u></div><b class="pc" id="pcM">50%</b></div>
+</section>
+<section class="pg" id="stP2">
+<div class="row"><span>FPS</span><button class="ck" id="ck60"><b>60</b><i></i></button><button class="ck" id="ck30"><b>30</b><i></i></button></div>
+<div class="row"><span>Hiển thị FPS</span><button class="ck" id="ckFps"><i></i></button></div>
+<div class="row"><span>Chế độ thấp</span><button class="ck" id="ckLow"><i></i></button><em id="lowNote">giảm lag cho máy yếu</em></div>
+</section>
+</div></div><img id="mlogo" data-a="assets/images/logo.png" alt="DAIKAI"><svg id="rune" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2V38"/><path d="M12 12L4.5 5M12 12L19.5 5"/><path d="M12 14L19 19.5L12 25"/><path d="M12 25L19 30.5L12 36"/></svg><div id="mpf"><button id="mpfB" aria-label="Hồ sơ"><small id="mpfT">PROFILE</small><span id="mpfN"></span><img id="mpfA" alt=""></button></div><div id="mr"><div id="sc"></div><button id="setB" class="mi"><svg class="mk" viewBox="0 0 10 16" aria-hidden="true"><path d="M5 1.2L9 8 5 14.8 1 8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="miter"/></svg><span>Setting</span></button><button id="play" class="mi sel"><svg class="mk" viewBox="0 0 10 16" aria-hidden="true"><path d="M5 1.2L9 8 5 14.8 1 8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="miter"/></svg><span>Play</span></button></div></div>
+<div id="msel"><button id="mBack" aria-label="Quay lại">‹ Quay lại</button>
+<div id="mBody">
+<div class="mp" id="mpCamp"><img id="mcLogo" data-a="assets/images/logo.png" alt="DAIKAI"><b id="mcNum">1</b><div id="mcRec"></div><small id="mcHint">Chạm để bắt đầu</small></div>
+<div class="mp" id="mpTour"><div id="mtL"><b id="mtTitle">TOURNAMENT</b><small id="mtSub">Màn chơi vô tận · bảng xếp hạng reset mỗi tuần</small><div id="mtRec"></div><button class="rb2" id="mtPlay">Chơi</button></div><div id="mtR"><div id="tbTm"></div><div id="tbTabs"><button class="rs sel" data-b="0">Tuần này</button><button class="rs" data-b="1">Tuần trước</button></div><div id="tbList" class="scy"></div><div id="tbMe"></div></div></div>
+</div>
+<div id="mTabs"><button class="mt sel" data-m="camp"><b>Campaign</b><small>Chế độ cốt truyện</small></button><button class="mt" data-m="tour"><b>Tournament</b><small>Xếp hạng theo tuần</small></button></div></div>
+<div id="acc"><h2>Tài khoản</h2>
+<div id="acS1"><div class="rl">EMAIL</div><input id="acEmail" type="email" inputmode="email" autocomplete="email" spellcheck="false" placeholder="ban@example.com"><div class="rl">MẬT KHẨU</div><input id="acPass" type="password" autocomplete="current-password" placeholder="Ít nhất 6 ký tự"><button class="rs" id="acGo">Đăng nhập</button><button class="rs" id="acReg">Đăng ký</button><button class="rs" id="acGg">Đăng nhập bằng Google</button><button class="rs" id="acFg">Quên mật khẩu</button></div>
+<div id="acMsg"></div><button id="acBack">‹ Quay lại</button></div>
+<div id="prof" class="scy"><div class="ver"><b>ALPHA</b><span>26.30.11</span></div><button class="xb" id="pfBack" aria-label="Đóng">✕</button><h2>Hồ sơ</h2>
+<div id="pfBody"><div id="pfL"><div id="pfId"><button id="pfAvB" aria-label="Đổi ảnh đại diện"><img id="pfAvI" alt=""><i>Đổi ảnh</i></button><div id="pfIdR"><div class="rl">TÊN NGƯỜI CHƠI</div><div id="pfNameRow"><input id="pfName" maxlength="12" spellcheck="false" autocomplete="off"><button class="rs" id="pfSave">Lưu tên</button></div></div></div><div id="acBox"></div></div>
+<div id="pfR"><div class="rl">ĐIỂM CAO NHẤT</div><div id="pfStat"></div></div></div>
+<div id="pfNote"></div></div>
+<div id="avp"><div id="avBox" class="scy"><button class="xb" id="avX" aria-label="Đóng">✕</button><h2>Ảnh đại diện</h2><div id="avGrid"></div><div id="avAct"><button class="rs" id="avUp">Tải ảnh lên</button><button class="rs" id="avRm">Dùng ảnh mặc định</button></div><input type="file" id="avFile" accept="image/*" hidden><div id="avMsg"></div></div></div>
+<div id="upg"><canvas id="upCl"></canvas><b id="upStg"></b><h2>Chọn nâng cấp</h2><div id="upArea"><img id="upChar" alt="">
+<button class="uc" id="upG"><span class="ul">Thêm nòng súng</span><span class="ub"><svg viewBox="0 0 40 40"><rect x="9" y="8" width="7" height="24" rx="1.5" fill="#444"/><rect x="24" y="8" width="7" height="24" rx="1.5" fill="#444"/><rect x="9" y="8" width="7" height="5" fill="#ffd24d"/><rect x="24" y="8" width="7" height="5" fill="#ffd24d"/></svg></span><span class="lv"></span><span class="pips"></span></button>
+<button class="uc" id="upS"><span class="ub"><img data-a="assets/images/sentry.png" alt=""></span><span class="lv"></span><span class="pips"></span><span class="ul">Flying sentry</span></button></div>
+<div id="upDesc"></div><button id="upOk" disabled>Xác nhận ›</button><canvas id="upCl2"></canvas></div><div id="upFade"></div>
+<div id="csel"><button id="cBack" aria-label="Quay lại">&lt;Back</button>
+<div id="cStage"><img id="cArt" alt=""><div id="cNav"><button id="cPrev" aria-label="Nhân vật trước">&lt;</button><b id="cName">Hachi</b><button id="cNext" aria-label="Nhân vật sau">&gt;</button></div></div>
+<div id="cStats">
+<div class="cr"><b>Tốc độ</b><span class="st" data-s="0"></span></div>
+<div class="cr"><b>Khai hoả</b><span class="st" data-s="1"></span></div>
+<div class="cr"><b>Sát thương</b><span class="st" data-s="2"></span></div>
+<div class="cr"><b>Hitbox</b><span class="st" data-s="3"></span></div>
+</div>
+<button id="cGo">Sẵn sàng</button>
+<div id="cHold" aria-hidden="true"><img id="cpH" data-a="assets/images/portrait_hachi.jpg" alt=""><img id="cpS" data-a="assets/images/portrait_sanyo.jpg" alt=""><img id="cpJ" data-a="assets/images/portrait_jin.jpg" alt=""></div></div>
+<div id="fps"></div>
+<div id="edbar"><span>Kéo nút / khung chơi để di chuyển · − / + đổi cỡ</span><button id="edMinus" aria-label="Nhỏ lại">−</button><b id="edPct">100%</b><button id="edPlus" aria-label="Phóng to">+</button><button id="edReset">Đặt lại</button><button id="edDone">Xong</button></div>
+<div id="app">
+<div class="zone" id="L"><div id="dpad"><i class="u"></i><i class="d"></i><i class="l"></i><i class="r"></i><div class="jb"></div><div class="jk"></div></div></div>
+<div id="g"><canvas id="c" width="384" height="448"></canvas>
+<div id="ov" style="display:none"><b id="msg"></b></div></div>
+<div class="zone" id="R"><div id="hud">
+<div class="hr hs"><span>SCORE</span><b id="hSc">0</b></div>
+<div class="hr"><span>MANA</span><b id="hMn">100</b></div><div class="hb tk"><i id="hMb" style="width:100%"></i></div>
+<div class="hr" id="hSoR" style="display:none"><span>SOUL</span><b id="hSo">15</b></div><div class="hb so" id="hSoB" style="display:none"><i id="hSoI" style="width:50%"></i></div>
+<div class="hr"><span>POWER</span><b id="hPw">0</b></div><div class="hb p"><i id="hPb"></i></div>
+<div class="hr"><span>SPEED</span><b id="hSp">0</b></div><div class="hb s"><i id="hSb"></i></div>
+</div><div id="btns">
+<div class="b" id="bB" data-k="bomb"><svg viewBox="0 0 24 24" fill="none" stroke="#1a9a1a" stroke-width="1.6"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.5 5.7 21l1.5-7L2 9.3l7-.8z"/></svg></div>
+<div class="b" id="bF" data-k="slow"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6" fill="#f00"/></svg></div>
+<div class="b" id="bS" data-k="shoot"><svg viewBox="0 0 24 24"><path d="M6 17l4-11h8l-3 11z" fill="#c9c3b0"/></svg></div>
+</div></div></div>
+<script src="assets.js"></script>
+<script src="firebase-config.js"></script>
+<script src="script.js"></script>
+<script type="module" src="firebase.js"></script></body></html>
